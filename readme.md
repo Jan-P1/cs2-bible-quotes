@@ -1,6 +1,7 @@
-# Project Title
+# CS2 Jesus
 
-A brief description of your project.
+Brings your favourite bible verses into the world of gaming.
+
 
 ## Table of Contents
 
